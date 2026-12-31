@@ -1,6 +1,11 @@
 {
   "VERSION_NAME": "3.0.1",
+  "MANDATORY": false,
+  "CHANGELOG": [
+    "Novedades en el aviso",
+    "Botón para buscar actualizaciones"
+  ],
   "APKS": {
-    "com.source": "https://github.com/francoobandotello410-ops/WhatsAppX-Version-Check/releases/download/v3.0.1/app.apk"
+    "com.source": "https://github.com/francoobandotello410-ops/WhatsAppX-Version-Check/releases/download/v3.0.2/app.apk"
   }
 }
