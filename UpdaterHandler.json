@@ -1,0 +1,6 @@
+{
+  "VERSION_NAME": "3.0.1",
+  "APKS": {
+    "com.tu.paquete": "https://github.com/francoobandotello410-ops/WhatsAppX-Version-Check/releases/download/v3.0.1/app.apk"
+  }
+}
